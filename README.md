@@ -1,142 +1,103 @@
-<div align="center">
-
 # Hi, I'm Avishkar Pawar 👋
 
-**Systems Engineer | Backend Developer | AI/ML Engineer**
+**M.Tech Computer Science Student | Backend Developer | Distributed Systems Enthusiast**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/avishkarpawar)
-[![Portfolio](https://img.shields.io/badge/Portfolio-3A8F85?style=for-the-badge&logo=safari&logoColor=white)](https://avishkar-004.github.io)
-[![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/avishkar-pawar.3cf03fe8)
+I enjoy building backend systems, database technologies, and distributed applications. I am interested in understanding how systems work internally and building them from the ground up.
 
-</div>
-
----
-
-### 🎯 About Me
-
-- 🎓 **B.Tech Computer Engineering** @ MIT Academy of Engineering, Pune — **CGPA 9.24/10**
-- 🏆 **GATE 2026 Qualified** — AIR **3124** | Score **601** | 51.45/100 marks *(3x improvement from GATE 2025 AIR 9860)*
-- 💼 **Software Developer** @ OSMOS (Jul 2025 – May 2026)
-- 🔧 Building production-grade distributed systems from scratch in **C++, Java, and Python**
-- 📄 **13 Certifications** including CCNA (3x), PCAP, NPTEL courses, and Saylor University
+- 🎓 M.Tech in Computer Science at **IIT Dharwad** (2026–2028)
+- 🎓 B.Tech in Computer Engineering from **MIT Academy of Engineering** — CGPA: 9.24/10
+- 💼 Former Software Developer Intern at **OSMOS.ai**
+- 🏆 GATE 2026 Qualified — AIR 3124
+- 🔭 Interested in Backend Engineering, Database Systems, Distributed Systems, and System Design
 
 ---
 
-### 🚀 Featured Projects
+## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="33%" valign="top">
+### [MiniDB](https://github.com/avishkar-004/minidb)
+**Database Engine | C++17**
 
-#### [MiniDB](https://github.com/avishkar-004/minidb)
-**Distributed Database** — C++17
+A database system built from scratch to explore database internals and storage concepts.
 
-Built from scratch with B+ Tree indexing, MVCC transactions, Raft consensus, full query processing with JOINs, sharding, and HTTP monitoring.
+- Implemented B+ Tree indexing and SQL query processing.
+- Worked on transaction management using MVCC.
+- Implemented Write-Ahead Logging (WAL) and buffer pool management.
+- Developed TCP-based client-server communication.
 
-`10,000+ ops/sec` · `<1ms latency` · `99 commits`
+### [StreamFlow](https://github.com/avishkar-004/streamflow)
+**Distributed Event Streaming Platform | Java**
 
-</td>
-<td width="33%" valign="top">
+A Kafka-inspired event streaming system exploring distributed messaging concepts.
 
-#### [StreamFlow](https://github.com/avishkar-004/streamflow)
-**Event Streaming Platform** — Java 17
+- Implemented TCP-based communication using Netty.
+- Developed consumer-group message processing.
+- Worked on leader-follower replication.
+- Built a Spring Boot administration API.
 
-Kafka-like system with Netty TCP, consumer groups, leader-follower replication, Spring Boot admin API, and Docker deployment.
+### [VectorFlow](https://github.com/avishkar-004/vectorflow)
+**Vector Database | Python**
 
-`50,000+ msg/sec` · `Zero-copy I/O` · `78 commits`
+A vector database project focused on approximate nearest-neighbor search and AI application integration.
 
-</td>
-<td width="33%" valign="top">
-
-#### [VectorFlow](https://github.com/avishkar-004/vectorflow)
-**AI Vector Database** — Python 3.11
-
-HNSW indexing for ANN search, FastAPI REST server, WAL persistence, consistent hash sharding, and RAG pipeline integration.
-
-`1M+ vectors` · `<100ms search` · `52 commits`
-
-</td>
-</tr>
-</table>
+- Implemented HNSW-based vector search.
+- Developed WAL-based persistence.
+- Worked on distributed sharding.
+- Built FastAPI interfaces and RAG integration.
 
 ---
 
-### 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-**Languages:**
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+**Languages:** C++, Java, Python, JavaScript, SQL
 
-**Frameworks & Tools:**
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+**Backend:** Node.js, Express.js, FastAPI, REST APIs
 
-**Databases:**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+**Frontend:** React, Vue.js, HTML, CSS
 
-**Core Concepts:** Distributed Systems · Database Internals · Raft Consensus · System Design · Data Structures & Algorithms · Computer Networks · Operating Systems
+**Databases:** MySQL, PostgreSQL, MongoDB, Redis
+
+**Tools & Technologies:** Git, Docker, Linux, Kafka, AWS, CI/CD
+
+**Core Concepts:** Data Structures & Algorithms, Database Internals, Distributed Systems, Operating Systems, Computer Networks, System Design
 
 ---
 
-### 🏅 GATE 2026 Achievement
+## 💼 Experience
 
-| | GATE 2025 | GATE 2026 | Improvement |
-|---|-----------|-----------|-------------|
-| **AIR** | 9,860 | **3,124** | **3.16x** |
-| **Score** | 453 | **601** | +148 |
-| **Marks** | 39.32/100 | **51.45/100** | +12.13 |
+**OSMOS.ai — Software Developer Intern (Backend)**  
+*July 2025 – May 2026*
 
----
+- Developed backend services using Node.js and Python for an advertising technology platform.
+- Worked on Python automation for vendor billing and daily billing calculations.
+- Contributed to configurable billing logic and Kafka-based producer-consumer workflows.
 
-### 📊 GitHub Activity
+**Core-Decimal Solutions — Software Developer Intern**  
+*February 2025 – July 2025*
 
-| Metric | Value |
-|--------|-------|
-| **Public Repos** | 27 |
-| **Flagship Projects** | 3 (MiniDB, StreamFlow, VectorFlow) |
-| **Total Commits** | 229+ across flagship projects |
-| **Languages** | C++, Java, Python, TypeScript, JavaScript, PHP |
-| **Contribution Timeline** | Jul 2025 — Present |
+- Worked on full-stack application development using Vue.js and Express.js.
+- Developed reusable frontend components and dynamic form-building functionality.
+- Worked with Sequelize and MySQL for backend data models.
 
 ---
 
-### 📜 Certifications
+## 🎓 Education
 
-| Certification | Issuer |
-|---|---|
-| AWS Certified Cloud Practitioner | Amazon Web Services |
-| CCNA: Introduction to Networks | Cisco |
-| CCNA: Switching, Routing, and Wireless | Cisco |
-| CCNA: Enterprise Networking, Security | Cisco |
-| PCAP: Programming Essentials in Python | Python Institute |
-| Programming in Modern C++ | NPTEL |
-| Introduction to Machine Learning | NPTEL |
-| CS260: Cryptography & Network Security | Saylor University |
-| Red Hat Academy Program | Red Hat |
+| Institution | Degree | Duration |
+|---|---|---|
+| IIT Dharwad | M.Tech, Computer Science | 2026–2028 |
+| MIT Academy of Engineering | B.Tech, Computer Engineering | 2022–2026 |
 
 ---
 
-### 📫 Contact
+## 🏆 Achievement
 
-- **Email:** avishkarpawar004@gmail.com
-- **Phone:** +91-8623005430
-- **Location:** Pune, Maharashtra, India
+- **GATE 2026:** All India Rank 3124
 
 ---
 
-<div align="center">
-<i>Press ` on my <a href="https://avishkar-004.github.io">portfolio</a> for a hidden terminal Easter egg 🖥️</i>
-</div>
+## 📫 Connect With Me
+
+- 🌐 [Portfolio](https://avishkar-004.github.io/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/avishkarpawar)
+- 📧 [Email](mailto:avishkarpawar004@gmail.com)
+
